@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Galería accesible</title>
+  <link rel="stylesheet" href="gallery.css" />
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Galería accesible</h1>
+  </header>
+
+  <div id="image" aria-live="polite">
+    Pase el ratón por encima de una imagen para mostrarla aquí
+  </div>
+
+  <figure>
+    <img class="preview" alt="Bandana violeta en cachorro" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/389177/bacon.jpg"
+         onmouseover="upDate(this)" onmouseleave="unDo()" />
+    <figcaption>Bandana</figcaption>
+  </figure>
+
+  <figure>
+    <img class="preview" alt="Perro con su dueño al atardecer" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/389177/bacon2.JPG"
+         onmouseover="upDate(this)" onmouseleave="unDo()" />
+    <figcaption>Con mi humano</figcaption>
+  </figure>
+
+  <figure>
+    <img class="preview" alt="Perrito joven mirando a la cámara" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/389177/bacon3.jpg"
+         onmouseover="upDate(this)" onmouseleave="unDo()" />
+    <figcaption>Joven</figcaption>
+  </figure>
+
+  <figure>
+    <img class="preview" alt="Perro corriendo en césped" src="https://picsum.photos/id/237/600/400"
+         onmouseover="upDate(this)" onmouseleave="unDo()" />
+    <figcaption>Césped</figcaption>
+  </figure>
+
+  <figure>
+    <img class="preview" alt="Hocico en primer plano" src="https://picsum.photos/id/1025/600/400"
+         onmouseover="upDate(this)" onmouseleave="unDo()" />
+    <figcaption>Primer plano</figcaption>
+  </figure>
+
+  <figure>
+    <img class="preview" alt="Perro en montaña nevada" src="https://picsum.photos/id/1003/600/400"
+         onmouseover="upDate(this)" onmouseleave="unDo()" />
+    <figcaption>Montaña</figcaption>
+  </figure>
+</body>
+</html>
